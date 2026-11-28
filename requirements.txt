@@ -1,2 +1,5 @@
+python-telegram-bot
+yfinance
+pandas
 alpaca-py
 numpy
